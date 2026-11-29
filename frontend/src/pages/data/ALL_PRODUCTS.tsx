@@ -45,14 +45,15 @@ import bigCosmeticBag from '../../img/big-cosmetic-bag.jpg';
 import bigCosmeticBag2 from '../../img/big-cosmetic-bag_2.jpg';
 import bigCosmeticBag3 from '../../img/big-cosmetic-bag_3.jpg';
 import bigCosmeticBag4 from '../../img/big-cosmetic-bag_4.jpg';
+import bigCosmeticBag5 from '../../img/big-cosmetic-bag_5.jpg';
 
-import passportCover from '../../img/passport-cover.jpg';
+import passportCover from '../../img/passport-cover.png';
 import passportCover2 from '../../img/passport-cover_2.jpg';
 import passportCover3 from '../../img/passport-cover_3.jpg';
 import passportCover4 from '../../img/passport-cover_4.jpg';
 import passportCover5 from '../../img/passport-cover_5.jpg';
 
-import zipperedWallet from '../../img/zippered-wallet.jpg';
+import zipperedWallet from '../../img/zippered-wallet.png';
 import zipperedWallet2 from '../../img/zippered-wallet_2.jpg';
 import zipperedWallet3 from '../../img/zippered-wallet_3.jpg';
 
@@ -172,7 +173,7 @@ export const ALL_PRODUCTS: IProduct[] = [
         <li>Waterproof and durable</li>
         <li>Usually one side with print, the other fully silver</li>
       </ul>,
-    images: [bigCosmeticBag, bigCosmeticBag2, bigCosmeticBag3, bigCosmeticBag4],
+    images: [bigCosmeticBag, bigCosmeticBag2, bigCosmeticBag3, bigCosmeticBag4, bigCosmeticBag5],
     category: "makeup-bags",
     id: "big-cosmetic-bag",
     dimensions: { h: 22, w: 28, d: 6 }

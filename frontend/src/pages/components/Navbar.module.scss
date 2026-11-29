@@ -41,6 +41,22 @@
   font-weight: bold;
 }
 
+.navRight {
+  @include mobile {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    justify-items: center;
+  }
+}
+
+.workshopsLink {
+  @include mobile {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    color: #f763fb;
+  }
+}
+
 .navLink {
   text-decoration: none;
   color: #333;

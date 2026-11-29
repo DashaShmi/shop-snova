@@ -15,6 +15,7 @@ export default function Navbar() {
 
       <div className={styles.navRight}>
         <Link to="/shop" className={styles.navLink}>Shop</Link>
+        <a href="https://workshop.snova.eco/" className={`${styles.navLink} ${styles.workshopsLink}`}>Workshops</a>
         <Link to="/about" className={styles.navLink}>About</Link>
         <Link to="/contact" className={styles.navLink}>Contacts</Link>
         <div className={styles.cartWrapper}>

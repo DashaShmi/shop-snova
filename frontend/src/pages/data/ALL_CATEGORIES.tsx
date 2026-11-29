@@ -1,6 +1,6 @@
-import carabiner5 from '../../img/carabiner_5.jpg';
+import banerMakeupBags from '../../img/carabiner_5.jpg';
 import silverBag from '../../img/silver-bag.jpg';
-import passportCover from '../../img/passport-cover.jpg';
+import passportCover from '../../img/passport-cover.png';
 import banerWallet from '../../img/banerWallet.jpg';
 
 
@@ -37,6 +37,6 @@ export const ALL_CATEGORIES: ICategories[] = [
     name: "Makeup bags",
     id: "makeup-bags",
     description: 'Bathroom bags made of recycled plastic',
-    img: carabiner5
+    img: banerMakeupBags
   },
 ];
