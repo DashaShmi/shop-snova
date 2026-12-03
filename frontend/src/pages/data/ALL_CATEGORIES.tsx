@@ -1,4 +1,4 @@
-import banerMakeupBags from '../../img/carabiner_5.jpg';
+import banerMakeupBags from '../../img/big-cosmetic-bag_5.jpg';
 import silverBag from '../../img/silver-bag.jpg';
 import passportCover from '../../img/passport-cover.png';
 import banerWallet from '../../img/banerWallet.jpg';

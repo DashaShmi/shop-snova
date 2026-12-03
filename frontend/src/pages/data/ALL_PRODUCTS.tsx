@@ -6,9 +6,10 @@ import bifoldWallet3 from '../../img/bifold-wallet_3.jpg';
 import bifoldWallet4 from '../../img/bifold-wallet_4.jpg';
 import bifoldWallet5 from '../../img/bifold-wallet_5.jpg';
 
-import docholder from '../../img/docholder.jpg';
-import docholder2 from '../../img/docholder_2.png';
+import docholder from '../../img/docholder.png';
+import docholder2 from '../../img/docholder_2.jpg';
 import docholder3 from '../../img/docholder_3.png';
+import docholder4 from '../../img/docholder_4.png';
 
 import silverBag from '../../img/silver-bag.jpg';
 import silverBag2 from '../../img/silver-bag_2.jpg';
@@ -49,7 +50,7 @@ import bigCosmeticBag5 from '../../img/big-cosmetic-bag_5.jpg';
 
 import passportCover from '../../img/passport-cover.png';
 import passportCover2 from '../../img/passport-cover_2.jpg';
-import passportCover3 from '../../img/passport-cover_3.jpg';
+import passportCover3 from '../../img/passport-cover_3.png';
 import passportCover4 from '../../img/passport-cover_4.jpg';
 import passportCover5 from '../../img/passport-cover_5.jpg';
 
@@ -139,7 +140,7 @@ export const ALL_PRODUCTS: IProduct[] = [
         <li>Sustainable</li>
         <li>Waterproof and durable</li>
       </ul>,
-    images: [docholder, docholder2, docholder3],
+    images: [docholder, docholder2, docholder3, docholder4],
     category: "passport-covers",
     id: "docholder",
     dimensions: { h: 15, w: 11 }
